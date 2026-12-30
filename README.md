@@ -1,40 +1,46 @@
-![Vlasios Biti — Independent IT Consultant working on AI agents, automation and secure infrastructure](./profile.svg)
+[![Animated network simulation showing a primary link outage and automatic failover to a backup route](operations.gif)](operations.gif)
 
-<p align="center"><strong>Tirana, Albania</strong> &nbsp; · &nbsp; <a href="mailto:vlasiosbiti@gmail.com">vlasiosbiti@gmail.com</a></p>
+When the primary link fails, traffic shifts to the backup route. The console shows how response time changes until the main link recovers.
 
-I work at both ends of a business system, from the network carrying a call to the software that turns it into a follow-up task. I lead AI development and stay hands-on with the infrastructure behind it.
+## Independent IT consultant
 
-## What I build
+I manage networks and servers, lead AI development and build business software. I work with the people who use these systems to decide what to automate and when a human needs to step in.
 
-**AI agents & workflows**  
-I connect language models to internal tools and decide what an agent can read, what it can remember and when it should ask a person to step in.
+| Focus | What I do |
+| :--- | :--- |
+| **Network engineering** | Connect offices through secure tunnels, segment traffic and plan backup routes for data and voice. |
+| **Security & systems** | Manage access, monitor virtual servers and investigate incidents from the firewall to the application. |
+| **AI & business software** | Build AI agents and connect CRM, ERP and VoIP systems to automate case tracking and reporting. |
 
-**Business software & automation**  
-I connect CRM and ERP systems with telephony, automate data imports and build checks that catch duplicate records before they reach a live database.
+## Tools I work with
 
-**Networks & security**  
-I design segmented networks, manage virtual servers and set up monitoring so teams can trace a service issue from the application back to the network.
+| Area | Technologies |
+| :--- | :--- |
+| **Infrastructure** | <img src="linux.svg" width="18" height="18" alt=""> Linux &nbsp; <img src="proxmox.svg" width="18" height="18" alt=""> Proxmox &nbsp; <img src="docker.svg" width="18" height="18" alt=""> Docker &nbsp; <img src="gnubash.svg" width="18" height="18" alt=""> Bash |
+| **Network & access** | <img src="wireguard.svg" width="18" height="18" alt=""> WireGuard &nbsp; <img src="cloudflare.svg" width="18" height="18" alt=""> Cloudflare |
+| **Development** | <img src="python.svg" width="18" height="18" alt=""> Python &nbsp; <img src="typescript.svg" width="18" height="18" alt=""> TypeScript &nbsp; <img src="react.svg" width="18" height="18" alt=""> React &nbsp; <img src="sqlite.svg" width="18" height="18" alt=""> SQLite |
+| **Delivery** | <img src="git.svg" width="18" height="18" alt=""> Git &nbsp; <img src="gitlab.svg" width="18" height="18" alt=""> GitLab &nbsp; <img src="github.svg" width="18" height="18" alt=""> GitHub |
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+  <img alt="Daily GitHub contributions and animated snake" src="./assets/snake-light.svg" width="960">
+</picture>
+
+<sub>Includes anonymized private contributions.</sub>
 
 <details>
-<summary><strong>Inside a workflow · From a phone call to a case history</strong></summary>
+<summary><strong>How I investigate a service outage</strong></summary>
 
-1. A call event arrives from the phone system.
-2. The integration checks for a matching case and a duplicate event.
-3. A confirmed match adds the call to the case timeline. Ambiguous matches go to a person for review.
-4. The next person handling the case can see the conversation history and the follow-up needed.
+I compare affected sites, check network reachability and DNS, then test the application. Once service is back, I repeat the original user task and check monitoring for recurring errors.
 
 </details>
 
 <details>
-<summary><strong>Tools &amp; protocols I work with</strong></summary>
+<summary><strong>Where I use AI in operations</strong></summary>
 
-- **Development** — Python, TypeScript, SQL, REST APIs, Playwright
-- **Infrastructure** — Linux, virtualization, containers, DNS, TLS
-- **Networking** — VLANs, VPNs, routing, firewalls, SNMP
-- **Communications** — VoIP, SIP, email routing
+For fleet monitoring, rules flag unusual changes in fuel use. An assistant summarizes trip history for an operator and points out missing readings before anyone acts on incomplete data.
 
 </details>
-
----
-
-I keep client work private. If you have a workflow you want to automate or a system you need to connect, [tell me how it works today](mailto:vlasiosbiti@gmail.com).
